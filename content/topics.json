@@ -1,0 +1,537 @@
+[
+  {
+    "slug": "wearable-iot",
+    "title": {
+      "ko": "웨어러블 · IoT 펌웨어",
+      "en": "Wearable & IoT firmware"
+    },
+    "summary": {
+      "ko": "반지·밴드처럼 작은 기기가 끊기지 않고 연결되게 만드는 일",
+      "en": "Keeping small devices like rings and bands reliably connected"
+    },
+    "tags": [
+      "wearable",
+      "ble",
+      "esp32",
+      "firmware"
+    ],
+    "intro": {
+      "ko": "반지와 밴드 형태 기기의 WiFi·BLE 펌웨어를 다룹니다. ESP32 기반 기기의 연결 안정성, 로그 수집, 펌웨어 자체 검증 방법을 살펴봅니다.",
+      "en": "Firmware for ring- and band-type devices over WiFi and BLE. I look at connection stability, log collection, and firmware self-verification on ESP32-based hardware."
+    },
+    "related": [
+      "digital-health",
+      "apple-apps",
+      "camera-streaming"
+    ],
+    "records": [],
+    "images": [],
+    "projects": [
+      {
+        "slug": "ring-wifi-firmware",
+        "title": {
+          "ko": "반지형 기기 WiFi 중계 펌웨어",
+          "en": "WiFi relay firmware for a ring device"
+        },
+        "summary": {
+          "ko": "반지에서 모은 생체 데이터를 WiFi로 전달하는 ESP32 펌웨어와, 동작을 확인하는 로그 도구를 다룹니다.",
+          "en": "ESP32 firmware that relays biometric data collected by a ring over WiFi, plus a logging tool for checking how it behaves."
+        },
+        "status": "",
+        "tags": [
+          "esp32",
+          "firmware",
+          "wearable"
+        ],
+        "image": {
+          "src": "/images/projects/ring-wifi-firmware.svg",
+          "alt": {
+            "ko": "반지와 무선 신호를 단순하게 그린 선 그림",
+            "en": "Line drawing of a ring with wireless signal arcs"
+          }
+        }
+      },
+      {
+        "slug": "band-ble",
+        "title": {
+          "ko": "밴드 BLE 데이터 수집",
+          "en": "BLE data collection from a band"
+        },
+        "summary": {
+          "ko": "손목 밴드의 측정값을 BLE로 안정적으로 받아 오는 연동 작업입니다.",
+          "en": "Integration work for reliably receiving measurements from a wrist band over BLE."
+        },
+        "status": "",
+        "tags": [
+          "ble",
+          "wearable"
+        ],
+        "image": {
+          "src": "/images/projects/band-ble.svg",
+          "alt": {
+            "ko": "손목 밴드와 무선 신호를 단순하게 그린 선 그림",
+            "en": "Line drawing of a wrist band with wireless signal arcs"
+          }
+        }
+      },
+      {
+        "slug": "ble-radar",
+        "title": {
+          "ko": "BLE 레이더",
+          "en": "BLE Radar"
+        },
+        "summary": {
+          "ko": "주변 BLE 기기를 살펴보는 도구의 기획서를 다듬고 있습니다.",
+          "en": "Refining the plan for a tool that surveys nearby BLE devices."
+        },
+        "status": {
+          "ko": "기획",
+          "en": "Planning"
+        },
+        "tags": [
+          "ble"
+        ],
+        "image": {
+          "src": "/images/projects/ble-radar.svg",
+          "alt": {
+            "ko": "동심원 위에 점이 찍힌 레이더 화면 선 그림",
+            "en": "Line drawing of a radar screen with dots on concentric circles"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "slug": "digital-health",
+    "title": {
+      "ko": "디지털 헬스 · 생체신호",
+      "en": "Digital health & biosignals"
+    },
+    "summary": {
+      "ko": "귀 영상, 뇌파, 소리처럼 몸에서 나오는 신호를 읽는 기기와 앱",
+      "en": "Devices and apps that read signals from the body: ear imaging, EEG, sound"
+    },
+    "tags": [
+      "digital-health",
+      "otoscope",
+      "eeg",
+      "sound"
+    ],
+    "intro": {
+      "ko": "디지털 이경 영상 판독, 뇌파 센서, 개인 맞춤 사운드 추천처럼 생체신호를 측정하고 해석하는 기기와 앱을 다룹니다.",
+      "en": "Devices and apps that measure and interpret biosignals, such as digital otoscope image reading, EEG sensors, and personalised sound recommendation."
+    },
+    "related": [
+      "wearable-iot",
+      "apple-apps"
+    ],
+    "records": [],
+    "images": [],
+    "projects": [
+      {
+        "slug": "otoscope-reading",
+        "title": {
+          "ko": "디지털 이경 영상 판독 앱",
+          "en": "Digital otoscope image reading app"
+        },
+        "summary": {
+          "ko": "이경으로 촬영한 귀 영상을 읽어 주는 iPad 앱과 시연 환경을 다룹니다.",
+          "en": "An iPad app that reads ear images taken with an otoscope, together with its demo setup."
+        },
+        "status": "",
+        "tags": [
+          "otoscope",
+          "digital-health",
+          "ipados"
+        ],
+        "image": {
+          "src": "/images/projects/otoscope-reading.svg",
+          "alt": {
+            "ko": "이경으로 들여다본 둥근 시야를 단순하게 그린 선 그림",
+            "en": "Line drawing of the round field of view seen through an otoscope"
+          }
+        }
+      },
+      {
+        "slug": "eeg-meditation",
+        "title": {
+          "ko": "뇌파 명상 피드백 앱",
+          "en": "EEG meditation feedback app"
+        },
+        "summary": {
+          "ko": "블루투스 뇌파 센서의 신호를 읽어 명상 상태를 되돌려 주는 데스크톱 앱입니다.",
+          "en": "A desktop app that reads a Bluetooth EEG sensor and feeds the meditation state back to the user."
+        },
+        "status": "",
+        "tags": [
+          "eeg",
+          "digital-health"
+        ],
+        "image": {
+          "src": "/images/projects/eeg-meditation.svg",
+          "alt": {
+            "ko": "겹쳐진 세 줄의 뇌파 파형 선 그림",
+            "en": "Line drawing of three overlapping brainwave traces"
+          }
+        }
+      },
+      {
+        "slug": "healing-sound",
+        "title": {
+          "ko": "맞춤 힐링 사운드 추천",
+          "en": "Personalised healing sound recommendation"
+        },
+        "summary": {
+          "ko": "설문 응답을 바탕으로 사람마다 다른 소리를 추천하는 데스크톱 앱입니다.",
+          "en": "A desktop app that recommends sounds for each person based on their questionnaire answers."
+        },
+        "status": "",
+        "tags": [
+          "sound",
+          "digital-health"
+        ],
+        "image": {
+          "src": "/images/projects/healing-sound.svg",
+          "alt": {
+            "ko": "높이가 다른 막대로 이루어진 소리 파형 선 그림",
+            "en": "Line drawing of a sound waveform made of bars of different heights"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "slug": "apple-apps",
+    "title": {
+      "ko": "Apple 플랫폼 앱",
+      "en": "Apps for Apple platforms"
+    },
+    "summary": {
+      "ko": "iPhone·iPad·Mac에서 기기와 이어지는 앱과 모니터링 도구",
+      "en": "Apps and monitoring tools on iPhone, iPad and Mac that connect to devices"
+    },
+    "tags": [
+      "ios",
+      "ipados",
+      "macos",
+      "device-app"
+    ],
+    "intro": {
+      "ko": "iPhone·iPad 앱의 OS 버전 대응과 배포, 데모 기기 설치, 기기 상태를 보는 Mac 모니터링 도구를 다룹니다.",
+      "en": "Keeping iPhone and iPad apps current with new OS versions, shipping releases, setting up demo devices, and Mac tools for monitoring device status."
+    },
+    "related": [
+      "wearable-iot",
+      "digital-health",
+      "camera-streaming"
+    ],
+    "records": [],
+    "images": [],
+    "projects": [
+      {
+        "slug": "mobile-app-os-update",
+        "title": {
+          "ko": "모바일 앱 새 OS 버전 대응",
+          "en": "Updating a mobile app for a new OS release"
+        },
+        "summary": {
+          "ko": "운영 중인 iOS·Android 앱을 새 iOS 버전에 맞춰 점검하고 배포를 준비하는 작업입니다.",
+          "en": "Checking a live iOS and Android app against a new iOS release and preparing it for shipping."
+        },
+        "status": "",
+        "tags": [
+          "ios",
+          "device-app"
+        ],
+        "image": {
+          "src": "/images/projects/mobile-app-os-update.svg",
+          "alt": {
+            "ko": "겹쳐 놓인 두 대의 스마트폰 선 그림",
+            "en": "Line drawing of two overlapping smartphones"
+          }
+        }
+      },
+      {
+        "slug": "wearable-mac-monitor",
+        "title": {
+          "ko": "웨어러블 Mac 모니터",
+          "en": "Mac monitor for wearables"
+        },
+        "summary": {
+          "ko": "반지와 밴드의 측정값을 Mac에서 한눈에 확인하는 모니터링 앱입니다.",
+          "en": "A monitoring app for viewing ring and band measurements at a glance on a Mac."
+        },
+        "status": "",
+        "tags": [
+          "macos",
+          "device-app",
+          "wearable"
+        ],
+        "image": {
+          "src": "/images/projects/wearable-mac-monitor.svg",
+          "alt": {
+            "ko": "그래프가 표시된 모니터 선 그림",
+            "en": "Line drawing of a monitor showing a line chart"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "slug": "camera-streaming",
+    "title": {
+      "ko": "카메라 · 영상 스트리밍",
+      "en": "Cameras & video streaming"
+    },
+    "summary": {
+      "ko": "WiFi 카메라 P2P 프로토콜과 여러 화면을 한 번에 보는 뷰어",
+      "en": "P2P protocols for WiFi cameras, and viewers that show several feeds at once"
+    },
+    "tags": [
+      "wifi-camera",
+      "p2p",
+      "streaming",
+      "multi-viewer"
+    ],
+    "intro": {
+      "ko": "WiFi 카메라의 P2P 연결 프로토콜과, 여러 영상 스트림을 Mac에서 동시에 보는 멀티 뷰어를 다룹니다.",
+      "en": "P2P connection protocols for WiFi cameras, and a multi-viewer for watching several video streams on a Mac at the same time."
+    },
+    "related": [
+      "apple-apps",
+      "wearable-iot"
+    ],
+    "records": [],
+    "images": [],
+    "projects": [
+      {
+        "slug": "wifi-camera-p2p",
+        "title": {
+          "ko": "WiFi 카메라 P2P 프로토콜",
+          "en": "P2P protocol for WiFi cameras"
+        },
+        "summary": {
+          "ko": "WiFi 카메라가 P2P로 연결되고 영상을 주고받는 방식을 살펴봅니다.",
+          "en": "Looking into how WiFi cameras connect peer-to-peer and exchange video."
+        },
+        "status": "",
+        "tags": [
+          "wifi-camera",
+          "p2p",
+          "streaming"
+        ],
+        "image": {
+          "src": "/images/projects/wifi-camera-p2p.svg",
+          "alt": {
+            "ko": "점선으로 이어진 두 대의 카메라 선 그림",
+            "en": "Line drawing of two cameras joined by a dotted line"
+          }
+        }
+      },
+      {
+        "slug": "mac-multi-viewer",
+        "title": {
+          "ko": "Mac 멀티 뷰어",
+          "en": "Mac multi-viewer"
+        },
+        "summary": {
+          "ko": "여러 영상 소스를 CCTV 뷰어처럼 분할 화면으로 동시에 재생하는 Mac 앱입니다.",
+          "en": "A Mac app that plays several video sources at once in a split screen, like a CCTV viewer."
+        },
+        "status": {
+          "ko": "시제품 완료",
+          "en": "Prototype done"
+        },
+        "tags": [
+          "multi-viewer",
+          "streaming",
+          "macos"
+        ],
+        "image": {
+          "src": "/images/projects/mac-multi-viewer.svg",
+          "alt": {
+            "ko": "네 칸으로 나뉜 영상 재생 화면 선 그림",
+            "en": "Line drawing of a video window split into four panes"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "slug": "ai-agents",
+    "title": {
+      "ko": "AI 에이전트로 일하기",
+      "en": "Working with AI agents"
+    },
+    "summary": {
+      "ko": "에이전트와 함께 기획·개발·검증·인수인계를 이어 가는 작업 방식",
+      "en": "Planning, building, verifying and handing off work together with agents"
+    },
+    "tags": [
+      "ai-agents",
+      "claude-code",
+      "handoff",
+      "workflow"
+    ],
+    "intro": {
+      "ko": "AI 코딩 에이전트와 함께 기획 문서 작성, 개발, 검증을 진행합니다. 핸드오프 문서로 작업을 이어 가는 방식과 여러 에이전트를 나눠 쓰는 방법을 실험합니다.",
+      "en": "I plan, build and verify with AI coding agents. I experiment with handoff documents that carry work across sessions, and with splitting work among several agents."
+    },
+    "related": [
+      "homelab",
+      "apple-apps"
+    ],
+    "records": [],
+    "images": [],
+    "projects": [
+      {
+        "slug": "handoff-docs",
+        "title": {
+          "ko": "핸드오프 문서로 작업 이어가기",
+          "en": "Carrying work across sessions with handoff documents"
+        },
+        "summary": {
+          "ko": "세션이 바뀌어도 작업이 끊기지 않도록 진행 상황을 문서로 남기고 이어받는 방식입니다.",
+          "en": "Writing progress down in a document so that work continues smoothly when the session changes."
+        },
+        "status": "",
+        "tags": [
+          "handoff",
+          "workflow",
+          "ai-agents"
+        ],
+        "image": {
+          "src": "/images/projects/handoff-docs.svg",
+          "alt": {
+            "ko": "화살표로 이어진 두 장의 문서 선 그림",
+            "en": "Line drawing of two documents joined by an arrow"
+          }
+        }
+      },
+      {
+        "slug": "multi-agent-roles",
+        "title": {
+          "ko": "여러 에이전트 역할 나누기",
+          "en": "Splitting roles among several agents"
+        },
+        "summary": {
+          "ko": "기획, 구현, 검증을 서로 다른 에이전트에게 맡겨 보는 구성 실험입니다.",
+          "en": "An experiment in giving planning, building and verification to different agents."
+        },
+        "status": "",
+        "tags": [
+          "ai-agents",
+          "claude-code",
+          "workflow"
+        ],
+        "image": {
+          "src": "/images/projects/multi-agent-roles.svg",
+          "alt": {
+            "ko": "가운데 원과 이어진 세 개의 원 선 그림",
+            "en": "Line drawing of three circles connected to one in the centre"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "slug": "homelab",
+    "title": {
+      "ko": "홈랩 · 개인 자동화",
+      "en": "Homelab & personal automation"
+    },
+    "summary": {
+      "ko": "Jetson, 원격 전원 예약, 가계부 자동화 같은 생활 인프라",
+      "en": "Everyday infrastructure such as a Jetson, scheduled remote power-on, and household budget automation"
+    },
+    "tags": [
+      "homelab",
+      "jetson",
+      "wake-on-lan",
+      "automation"
+    ],
+    "intro": {
+      "ko": "Jetson 콘솔, Wake-on-LAN 예약, 가계부 자동화처럼 집과 개인 업무에 쓰는 작은 인프라를 만듭니다.",
+      "en": "Small infrastructure for home and personal work: a Jetson console, scheduled Wake-on-LAN, and household budget automation."
+    },
+    "related": [
+      "ai-agents"
+    ],
+    "records": [],
+    "images": [],
+    "projects": [
+      {
+        "slug": "wol-scheduler",
+        "title": {
+          "ko": "Wake-on-LAN 스케줄러",
+          "en": "Wake-on-LAN scheduler"
+        },
+        "summary": {
+          "ko": "정해 둔 시간에 원격으로 컴퓨터를 켜 주는 작은 도구입니다.",
+          "en": "A small tool that powers on a computer remotely at a set time."
+        },
+        "status": "",
+        "tags": [
+          "wake-on-lan",
+          "automation",
+          "homelab"
+        ],
+        "image": {
+          "src": "/images/projects/wol-scheduler.svg",
+          "alt": {
+            "ko": "시계와 전원 기호 선 그림",
+            "en": "Line drawing of a clock and a power symbol"
+          }
+        }
+      },
+      {
+        "slug": "budget-automation",
+        "title": {
+          "ko": "가계부 자동화",
+          "en": "Household budget automation"
+        },
+        "summary": {
+          "ko": "가계부 스프레드시트를 분석해 반복되는 입력을 줄이는 작업입니다.",
+          "en": "Analysing a household budget spreadsheet to cut down on repetitive entry."
+        },
+        "status": "",
+        "tags": [
+          "automation"
+        ],
+        "image": {
+          "src": "/images/projects/budget-automation.svg",
+          "alt": {
+            "ko": "한 칸이 강조된 표 선 그림",
+            "en": "Line drawing of a table with one cell highlighted"
+          }
+        }
+      },
+      {
+        "slug": "jetson-console",
+        "title": {
+          "ko": "Jetson 콘솔",
+          "en": "Jetson console"
+        },
+        "summary": {
+          "ko": "Jetson 보드의 상태를 확인하고 다루는 개인용 콘솔을 만들 계획입니다.",
+          "en": "A planned personal console for checking on and operating a Jetson board."
+        },
+        "status": {
+          "ko": "예정",
+          "en": "Planned"
+        },
+        "tags": [
+          "jetson",
+          "homelab"
+        ],
+        "image": {
+          "src": "/images/projects/jetson-console.svg",
+          "alt": {
+            "ko": "칩이 올려진 개발 보드 선 그림",
+            "en": "Line drawing of a development board with a chip"
+          }
+        }
+      }
+    ]
+  }
+]

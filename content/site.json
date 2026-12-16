@@ -1,0 +1,28 @@
+{
+  "url": "https://leehanyoung.com",
+  "name": { "ko": "이한영", "en": "Hanyoung Lee" },
+  "tagline": {
+    "ko": "작은 기기와 앱을 만들며 배운 것을 기록합니다.",
+    "en": "Notes from learning to build small devices and apps."
+  },
+  "about_short": {
+    "ko": "웨어러블 기기, 헬스케어 센서, 그리고 그와 이어지는 앱을 다루고 있습니다. 아직 배우는 중이며, 그 과정에서 알게 된 것을 주제별로 정리해 둡니다.",
+    "en": "I work with wearable devices, healthcare sensors, and the apps that connect to them. I am still learning, and I keep what I pick up along the way organised by topic."
+  },
+  "about": {
+    "ko": [
+      "웨어러블과 IoT 기기의 펌웨어, 생체신호를 다루는 헬스케어 기기, 그리고 이들과 연결되는 iPhone·iPad·Mac 앱을 주로 다룹니다. 전문가라기보다는 필요한 것을 하나씩 배워 가며 만드는 쪽에 가깝습니다.",
+      "최근에는 AI 에이전트와 함께 일하는 방식을 많이 실험하고 있습니다. 이 사이트는 그렇게 배운 것을 잊지 않으려고 관심사별로 모아 두는 곳입니다. 틀린 내용이 있거나 같은 주제를 고민하고 계시다면 편하게 알려 주세요."
+    ],
+    "en": [
+      "Most of my work is around firmware for wearable and IoT devices, healthcare devices that deal with biosignals, and the iPhone, iPad and Mac apps that connect to them. I would not call myself an expert; I learn what each project needs as I go.",
+      "Lately I have been experimenting a lot with working alongside AI agents. This site is where I collect what I learn, grouped by interest, so I do not forget it. If something here is wrong, or you are thinking about the same topics, I would be glad to hear from you."
+    ]
+  },
+  "contact_note": {
+    "ko": "같은 주제에 관심 있는 분의 연락을 환영합니다.",
+    "en": "If you share any of these interests, feel free to get in touch."
+  },
+  "contacts_encoded": "F0ocQAIGAlZbQ1YECRdUDBoAExIjEwEJEEFNDAEZQ09UTg8QWQsaDFZbQ1YEHA1dEFVBWwYKAAQdGwMAAANbCQIaFQcMQwQcQxATDB0ISgQ=",
+  "private_url": ""
+}
