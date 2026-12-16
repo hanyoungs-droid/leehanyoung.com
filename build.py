@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """leehanyoung.com 정적 사이트 빌드. 표준 라이브러리만 사용.
 
-    python3 build.py                      # content/ + static/ -> dist/ (한글 /, 영문 /en/)
+    python3 build.py                      # content/ + static/ -> dist/ (영문 /, 한글 /ko/)
     python3 build.py contacts email=me@example.com github=https://github.com/me
                                           # 연락처를 암호화해 site.json에 저장 (평문은 저장소에 남지 않음)
 """
@@ -19,7 +19,7 @@ DIST = ROOT / "dist"
 SITE_JSON = ROOT / "content/site.json"
 TODAY = datetime.date.today().isoformat()
 PLACEHOLDER = re.compile(r"\[[^\]]+\]")
-LANGS = ("ko", "en")
+LANGS = ("en", "ko")
 KEY = "lhy-contact"
 
 site = json.loads(SITE_JSON.read_text(encoding="utf-8"))
@@ -84,7 +84,7 @@ def tr(value, lang):
 
 
 def P(lang, rel):
-    return ("/en" if lang == "en" else "") + rel
+    return ("/ko" if lang == "ko" else "") + rel
 
 
 def T(lang, slug):
@@ -153,7 +153,7 @@ def layout(lang, title, description, rel, body, jsonld, md_rel=None, current="",
     alt_md = f'<link rel="alternate" type="text/markdown" href="{P(lang, md_rel)}" title="Markdown">' if md_rel else ""
     hreflang = "\n".join(
         f'<link rel="alternate" hreflang="{code}" href="{BASE}{P(l, rel)}">'
-        for code, l in (("ko", "ko"), ("en", "en"), ("x-default", "ko"))
+        for code, l in (("en", "en"), ("ko", "ko"), ("x-default", "en"))
     )
     private = f'<a href="{e(site["private_url"])}" rel="nofollow">{u["private"]}</a>' if site.get("private_url") else ""
     return f"""<!doctype html>
@@ -456,7 +456,7 @@ def build_meta(index):
     write("tags.json", json.dumps({"site": BASE + "/", "generated": TODAY, "languages": list(LANGS), "tags": index}, ensure_ascii=False, indent=2) + "\n")
 
     llms = [f"# {site['name']['en']} ({site['name']['ko']})", "", f"> {site['tagline']['en']} / {site['tagline']['ko']}", "",
-            "This site is published in Korean (/) and English (/en/). Every page has a Markdown copy.", ""]
+            "This site is published in English (/) and Korean (/ko/). Every page has a Markdown copy.", ""]
     for lang, head in (("en", "Interests (English)"), ("ko", "관심사 (한국어)")):
         llms += [f"## {head}", ""]
         llms += [f"- [{tr(t['title'], lang)}]({BASE}{TM(lang, t['slug'])}): {tr(t['summary'], lang)}" for t in topics]
@@ -473,9 +473,9 @@ def build_meta(index):
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
           + "\n".join(entries) + "\n</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
-    body = ('<section class="page-head wrap"><h1>페이지를 찾을 수 없습니다</h1><p lang="en">Page not found.</p>'
-            '<p><a href="/">홈으로</a> · <a href="/en/" lang="en">Home</a></p></section>')
-    write("404.html", layout("ko", f"404 — {site['name']['ko']}", "페이지를 찾을 수 없습니다", "/", body, {"@context": "https://schema.org", "@type": "WebPage", "name": "404"}))
+    body = ('<section class="page-head wrap"><h1>Page not found</h1><p lang="ko">페이지를 찾을 수 없습니다.</p>'
+            '<p><a href="/">Home</a> · <a href="/ko/" lang="ko">홈으로</a></p></section>')
+    write("404.html", layout("en", f"404 — {site['name']['en']}", "Page not found", "/", body, {"@context": "https://schema.org", "@type": "WebPage", "name": "404"}))
     write("CNAME", BASE.split("//", 1)[1] + "\n")
     write(".nojekyll", "")
 
