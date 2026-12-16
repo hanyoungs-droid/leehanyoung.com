@@ -11,13 +11,25 @@ import html
 import json
 import re
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).parent
 DIST = ROOT / "dist"
 SITE_JSON = ROOT / "content/site.json"
-TODAY = datetime.date.today().isoformat()
+
+
+def last_change():
+    """수정일: 마지막 커밋 날짜(없으면 오늘). 빌드할 때마다 날짜가 바뀌지 않게 한다."""
+    try:
+        out = subprocess.run(["git", "log", "-1", "--format=%cs"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+        return out or datetime.date.today().isoformat()
+    except OSError:
+        return datetime.date.today().isoformat()
+
+
+TODAY = last_change()
 PLACEHOLDER = re.compile(r"\[[^\]]+\]")
 LANGS = ("en", "ko")
 KEY = "lhy-contact"
