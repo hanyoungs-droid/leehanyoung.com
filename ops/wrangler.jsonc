@@ -12,8 +12,8 @@
   ],
   "vars": {
     "ADMIN_HOST": "admin.leehanyoung.com",
-    "ACCESS_TEAM_DOMAIN": "",
-    "ACCESS_AUD": ""
+    "ACCESS_TEAM_DOMAIN": "sweet-water-b6a0.cloudflareaccess.com",
+    "ACCESS_AUD": "cbf35aa90667a31addcd3b1924580a599f0595c8f62249674c328237b1edeff9"
   },
   "d1_databases": [
     { "binding": "DB", "database_name": "lhy-ops", "database_id": "a42e53c5-4565-471b-beea-512978adf426" }
