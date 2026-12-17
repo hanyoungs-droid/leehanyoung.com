@@ -1,0 +1,21 @@
+{
+  // leehanyoung.com 운영 Worker 설정. 비밀 값은 이 파일에 두지 않는다.
+  "name": "lhy-ops",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-05-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  "routes": [
+    { "pattern": "leehanyoung.com/*", "zone_name": "leehanyoung.com" },
+    { "pattern": "admin.leehanyoung.com", "custom_domain": true }
+  ],
+  "vars": {
+    "ADMIN_HOST": "admin.leehanyoung.com",
+    "ACCESS_TEAM_DOMAIN": "",
+    "ACCESS_AUD": ""
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "lhy-ops", "database_id": "a42e53c5-4565-471b-beea-512978adf426" }
+  ]
+}

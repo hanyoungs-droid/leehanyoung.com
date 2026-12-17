@@ -71,6 +71,15 @@ UI = {
     },
 }
 
+# 머무른 시간 측정: 화면에 보인 시간(초)을 페이지를 떠날 때 한 번만 같은 사이트로 보낸다. 쿠키·식별자 없음.
+DWELL_JS = """<script>
+(function(){var s=0,t=performance.now(),v=document.visibilityState==='visible',d=false;
+function send(){if(v){s+=performance.now()-t}t=performance.now();if(d||s<1000)return;d=true;
+try{navigator.sendBeacon('/_v',JSON.stringify({p:location.pathname,t:Math.round(s/1000)}))}catch(e){}}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden'){send();v=false}else{v=true;t=performance.now()}});
+addEventListener('pagehide',send);})();
+</script>"""
+
 REVEAL_JS = """<script>
 document.querySelectorAll('[data-contact]').forEach(function (box) {
   var btn = box.querySelector('button');
@@ -217,6 +226,7 @@ def layout(lang, title, description, rel, body, jsonld, md_rel=None, current="",
 </div>
 </footer>
 {REVEAL_JS if script else ''}
+{DWELL_JS}
 </body>
 </html>
 """

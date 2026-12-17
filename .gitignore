@@ -3,3 +3,6 @@ dist/
 __pycache__/
 .omc/
 .claude/
+node_modules/
+.wrangler/
+.dev.vars
